@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #f6f7fb;
+    color: #111;
+}
+
+main {
+    max-width: 820px;
+    margin: 36px auto;
+    padding: 18px;
+    text-align: center;
+}
+
+.shapes {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    display: block;
+    margin: 18px auto;
+}
+
+.shape {
+    stroke-width: 5px;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    fill-opacity: 1;
+}
+
+.square {
+    stroke: #0b6a9b;
+    fill: #cfeaf7;
+}
+
+.rectangle {
+    stroke: #8b3d9e;
+    fill: #f2d9ff;
+}
+
+.circle {
+    stroke: #0b8a3e;
+    fill: #d9f6e4;
+}
+
+.animated-figure {
+    stroke: #b34747;
+    fill: #ffd9d9;
+    opacity: 0.98;
+}
+
+.animated-figure {
+    animation: colorShift 4s ease-in-out infinite alternate;
+}
+
+@keyframes colorShift {
+    0% {
+        stroke: #b34747;
+        fill: #ffd9d9;
+        transform-origin: 50% 50%;
+        transform: scale(1);
+    }
+    50% {
+        stroke: #ff8c42;
+        fill: #fff0d6;
+        transform: scale(1.05);
+    }
+    100% {
+        stroke: #3b6fb3;
+        fill: #d6e9ff;
+        transform: scale(0.98);
+    }
+}
+
+h1 {
+    font-size: 1.25rem;
+    margin: 6px 0 12px 0;
+}
+.note {
+    margin-top: 10px;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.animated-figure {
+    stroke: #b34747;
+    fill: #ffd9d9;
+    animation: colorShift 4s ease-in-out infinite alternate;
+}
+
+@keyframes colorShift {
+    0%   { stroke:#b34747; fill:#ffd9d9;   transform:scale(1);    }
+    50%  { stroke:#ff8c42; fill:#fff0d6;   transform:scale(1.05); }
+    100% { stroke:#3b6fb3; fill:#d6e9ff;   transform:scale(0.98); }
+}
